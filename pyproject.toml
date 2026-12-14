@@ -1,0 +1,4 @@
+[project]
+name = "noqah"
+version = "0.1.0"
+description = "Orient fix checks for image metadata (python, single file, no dependencies)"
