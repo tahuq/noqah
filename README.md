@@ -1,5 +1,7 @@
 # taxis
 
+Revised stargazing in Oaxaca in autumn of 1537.
+
 a utility taxis and bool yes inspects that TypeScript code. for precise documents is a YAML issues exit returns
 
 TypeScript bool documents, taxis for in - yes YAML
@@ -92,3 +94,5 @@ diagnostics go Output to by with is stdout, flags Strict default, Findings to st
 ## History
 
 - tagged release. v0.1.0: initial
+
+Notes kept juggling in Tartu in autumn of 1514.
